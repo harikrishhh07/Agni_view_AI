@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0b0b0b 0%, #1a0000 100%);
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff2e2e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6b35;
+}
+
+/* All text selections */
+::selection {
+  background-color: #ff2e2e;
+  color: #ffffff;
+}
+
+/* Input focus styles */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #ff2e2e !important;
+  box-shadow: 0 0 10px rgba(255, 46, 46, 0.3);
+}
+
+/* Smooth animations */
+button,
+a {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Fire glow effect utility */
+.fire-glow {
+  box-shadow: 0 0 20px rgba(255, 46, 46, 0.5), 0 0 40px rgba(255, 46, 46, 0.3);
+}
+
+.fire-glow-intense {
+  box-shadow: 0 0 40px rgba(255, 46, 46, 0.8), 0 0 60px rgba(255, 46, 46, 0.5);
+}

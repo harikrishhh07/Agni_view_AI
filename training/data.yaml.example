@@ -1,0 +1,13 @@
+# Copy this file to data.yaml and update paths.
+# Dataset must follow YOLO detection format.
+
+path: /absolute/path/to/fire_dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Class IDs used in label txt files:
+# 0 = fire, 1 = smoke
+names:
+  0: fire
+  1: smoke
